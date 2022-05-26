@@ -31,3 +31,5 @@ controller的对应方法中，在id参数上使用了@RequestParam注解。@Req
 
 解决
 有很多解决方法，只要让「当某个参数为null，@RequestParam中required为true且没有设置defaultValue参数时」这个条件不满足即可，比如给@RequestParam指定required=false。
+
+以上资料来源一位大佬指导
